@@ -1,0 +1,16 @@
+Start program
+
+Ask user to enter total monthly sales
+
+Set state tax rate to 0.05
+Set county tax rate to 0.025
+
+Calculate state tax = total sales × state tax rate
+Calculate county tax = total sales × county tax rate
+Calculate total tax = state tax + county tax
+
+Display county tax
+Display state tax
+Display total tax
+
+End program
