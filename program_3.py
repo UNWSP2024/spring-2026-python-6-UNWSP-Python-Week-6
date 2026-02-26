@@ -4,7 +4,26 @@
 # The state sales tax rate is 5 percent and the county sales tax rate is 2.5 percent.  
 # Write a program that asks the user to enter the total sales for the month.  
 # From this figure, the application should calculate and display the following:
+# Function to calculate taxes
+def calculate_tax(total_sales):
+    state_tax_rate = 0.05
+    county_tax_rate = 0.025
 
+    state_tax = total_sales * state_tax_rate
+    county_tax = total_sales * county_tax_rate
+    total_tax = state_tax + county_tax
+
+    return state_tax, county_tax, total_tax
+
+
+# Main program
+sales = float(input("Enter total sales for the month: $"))
+
+state_tax, county_tax, total_tax = calculate_tax(sales)
+
+print("County Sales Tax: $", round(county_tax, 2))
+print("State Sales Tax: $", round(state_tax, 2))
+print("Total Sales Tax: $", round(total_tax, 2))
 # The amount of county sales tax.
 # The amount of state sales tax.
 # The total sales tax (county plus state)
